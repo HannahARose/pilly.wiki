@@ -4,10 +4,10 @@ pop two numbers and push the result of their lesser than comparison
 <=:
 pop two numbers and push the result of their lesser than or equal to comparison
 
->:
+\>:
 pop two numbers and push the result of their greater than comparison
 
->=:
+\>=:
 pop two numbers and push the result of their greater than or equal to comparison
 
 =:
