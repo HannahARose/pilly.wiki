@@ -7,7 +7,7 @@ prints out the entire stack
 (synonym(s): .S)
 
 .":
-prints the next string ending with "\""
+prints the next string ending with "\\""
 
 SPACES:
 pops a number off the stack and prints that number of spaces
