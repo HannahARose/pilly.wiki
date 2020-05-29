@@ -5,14 +5,14 @@ Programs are parsed line by line by repeatedly evaluating the next 'word' (strin
 if the word is a number, it is added to the stack. Otherwise it is checked against the list of known words and if found the corresponding function is executed
 
 Strings are contained by one of the following: 
-- start: "\"", end: "\""
+- start: "\\"", end: "\\""
 - start: "STRING", end: "END"
 - start: "STR", end: "END"
 
 Comments are contained by one of the following:
 - start: "/*", end: "*/"
 - start: "//", end: "\n"
-- start: "\\", end: "\n"
+- start: "\\\\", end: "\n"
 - start: "(". end: ")"
 
 Lists are contained by: start: "[", end: "]"
