@@ -4,6 +4,8 @@ Programs are parsed line by line by repeatedly evaluating the next 'word' (strin
 
 if the word is a number, it is added to the stack. Otherwise it is checked against the list of known words and if found the corresponding function is executed
 
+Variables are declared by preceding their name with the word "VAR" or "Variable"
+
 Strings are contained by one of the following: 
 - start: "\\"", end: "\\""
 - start: "STRING", end: "END"
